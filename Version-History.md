@@ -1,4 +1,4 @@
-## Mailer 2.0
+## Msiler 2.0
 ### Changes
 * Grid splitter height was increased
 
