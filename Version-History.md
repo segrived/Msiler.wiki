@@ -1,4 +1,42 @@
-### Msiler 2.0 Beta 1
+## Mailer 2.0
+### Changes
+* Grid splitter height was increased
+
+## Mailer 2.0 RC
+### Bugs fixed
+* Fixed freeze by disabling hyperlink detection in AvalonEdit
+
+### Changes
+* Removed generic indicator (like `1) from type name part
+
+## Msiler 2.0 Beta 3
+### New features
+* New option: Display function names in listing. If true, function name will be prepended to bytecode listing.
+* Show parameters list after function name in method list
+
+### Bugs fixed
+* Bytecode listing is not updated between solution change/reopen
+* Overloaded functions shown same listing
+
+### Changes
+* Performance: Check assembly last write date instead of MD5 hash
+
+## Msiler 2.0 Beta 2
+### New features
+* Option to display offsets as decimal numbers instead of HEX
+* Display simple documentation and options/github links when solution is not opened or project is not built
+
+### Bugs fixed
+* Theme does not apply immediately on options change
+* Bytecode listing does not shown after unloading and rebuilding project without any changes
+* Fixed some mispelled words
+
+#### Changes
+* Added "About" windows
+* Updated VSIX preview
+* Some refactoring and code cleanup
+
+## Msiler 2.0 Beta 1
 ### New features
 * Copy listing feature (```CTRL+C``` or from context menu)
 * Implemented proper Visual Studio color theme detection (dark or light)
