@@ -9,3 +9,6 @@
 
 ## Show number in different bases with tooltip
 ![Number in dec, hex, octal, binary](http://i.imgur.com/uhYTd3l.png)
+
+## IL Instructions Help windows
+![IL Help](http://i.imgur.com/u7IxToE.png)
