@@ -1,7 +1,7 @@
 ## Follow mode
 When enabled, listing will be updated when editor caret position is changed. Disabled by default and can be enabled by "Follow mode" checkbox below listing. Can slightly decrease performance.
 
-At this time this feature works only with C#.
+**At this time this feature works only with C# and does not work with nested classes**
 
 ![Follow mode](http://i.imgur.com/PCVnPh7.gif)
 
