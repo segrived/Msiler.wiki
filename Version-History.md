@@ -10,16 +10,13 @@
 ### Bug fixes
 * Numbers highlighting fix
 * Parameters of non-static methods not handling correctly
-* "Follow mode" does not work with structure methods
 
 ## Changes
 * Bytecode listing caching: should improve overall performance. Cache will be cleaned when any listing generation option was changed or on solution unload.
 * Options was divided into several Dialog Pages. "Options" link now opens menu instead of general dialog page.
 * Exception handling: when extension can't generate listing, exception message and stacktrace will be displayed instead.
 * "Simplify function names" feature was extended
-* Do not use follow mode if "update listing only if visible" option is enabled and toolbox isn't visible
 * Added "What's new" link to welcome screen
-* Source code comments from pdb now will be ignored
 
 ## Msiler 2.0
 ### New features
