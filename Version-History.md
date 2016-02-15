@@ -1,46 +1,33 @@
+## Msiler 2.1
+### New features
+* **Visual Studio 2012 Support**
+* **Follow mode** - when enabled, listing will be updated when editor caret position is changed. Disabled by default and can be enabled by "Follow mode" checkbox below listing. Can slightly decrease performance. At this time this feature works only with C#.
+* **PDB files processing** - when enabled, Msiler will read information from PDB files and display source lines associated with instuctions (when available). If source code was changed after building, extension can display invalid source code. Rebuilding should fix this issue. Enabled by default, can increase listing generation time.
+* **Show instuction bytes option** - when enabled, extension will read instruction bytes. Disabled by default, can increase listing generation time.
+* Show number in different bases with tooltip
+* Added IL Instructions Help window
+
+### Bug fixes
+* Numbers highlighting fix
+* Parameters of non-static methods not handling correctly
+* "Follow mode" does not work with structure methods
+
+## Changes
+* Bytecode listing caching: should improve overall performance. Cache will be cleaned when any listing generation option was changed or on solution unload.
+* Options was divided into several Dialog Pages. "Options" link now opens menu instead of general dialog page.
+* Exception handling: when extension can't generate listing, exception message and stacktrace will be displayed instead.
+* "Simplify function names" feature was extended
+* Do not use follow mode if "update listing only if visible" option is enabled and toolbox isn't visible
+* Added "What's new" link to welcome screen
+* Source code comments from pdb now will be ignored
+
 ## Msiler 2.0
-### Changes
-* Grid splitter height was increased
-
-## Mailer 2.0 RC
-### Bugs fixed
-* Fixed freeze by disabling hyperlink detection in AvalonEdit
-
-### Changes
-* Removed generic indicator (like `1) from type name part
-
-## Msiler 2.0 Beta 3
-### New features
-* New option: Display function names in listing. If true, function name will be prepended to bytecode listing.
-* Show parameters list after function name in method list
-
-### Bugs fixed
-* Bytecode listing is not updated between solution change/reopen
-* Overloaded functions shown same listing
-
-### Changes
-* Performance: Check assembly last write date instead of MD5 hash
-
-## Msiler 2.0 Beta 2
-### New features
-* Option to display offsets as decimal numbers instead of HEX
-* Display simple documentation and options/github links when solution is not opened or project is not built
-
-### Bugs fixed
-* Theme does not apply immediately on options change
-* Bytecode listing does not shown after unloading and rebuilding project without any changes
-* Fixed some mispelled words
-
-#### Changes
-* Added "About" windows
-* Updated VSIX preview
-* Some refactoring and code cleanup
-
-## Msiler 2.0 Beta 1
 ### New features
 * Copy listing feature (```CTRL+C``` or from context menu)
 * Implemented proper Visual Studio color theme detection (dark or light)
 * Implemented options dialog page with some extension options
+* Show parameters list after function name in method list
+* Display simple documentation and options/github links when solution is not opened or project is not built
 
 #### Syntax highlighting
 * Numbers highlighting (includes HEX values)
@@ -70,6 +57,8 @@ Some methods now can be excluded from method list:
 * **Simplify function names** - if true, function names will be simplified (experimental)  *(default: false)*
 * **Upcased instruction names** - if true, all OpCode names will be upcased (```ldarg.0``` will be displayed as ```LDARG.0```) *(default: false)*
 * **Align listing** - if true, all instructions in listing will be aliged *(default: false)*
+* **Display function names in listing** - if true, function name will be prepended to bytecode listing.
+* **Display offsets as decimal numbers**
 
 Example: *With disabled option*
 ```
@@ -89,13 +78,20 @@ IL_001C call       System.IO.File.Exists
 IL_0021 ldc.i4.0
 ```
 
-### Bug fixed
+### Bug fixes
 * When no solution project(s) files is opened, extension throw an exception. Now, active startup project will be disassembled.
+* Bytecode listing is not updated between solution change/reopen
+* Overloaded functions shown same listing
+* Bytecode listing does not shown after unloading and rebuilding project without any changes
 
 ### Changes
 * New extension icon
 * Bottom tooltip with OpCode information was removed
 * Current function name between methods list and bytecode listing was removed
+* Removed generic indicator (like `1) from type name part
+* Performance: Check assembly last write date instead of MD5 hash
+* Added "About" windows
+* Updated VSIX preview
 
 ## Msiler 1.1
 * Visual Studio 2015 support (was tested in RC version)
