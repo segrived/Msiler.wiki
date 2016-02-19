@@ -1,3 +1,8 @@
+## Msiler 2.1.1
+### Bug fixes
+* Bug fixed: follow mode does not works with nested types
+* Bug fixed: follow mode does not works with methods which has multidimensional array parameters
+
 ## Msiler 2.1
 ### New features
 * **Visual Studio 2012 Support**
