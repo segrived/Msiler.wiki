@@ -1,7 +1,7 @@
 ## Msiler 2.1.1
 ### Bug fixes
-* Bug fixed: follow mode does not works with nested types
-* Bug fixed: follow mode does not works with methods which has multidimensional array parameters
+* Bug fixed: follow mode did not work with nested types
+* Bug fixed: follow mode did not work with methods which has multidimensional array parameters
 
 ## Msiler 2.1
 ### New features
