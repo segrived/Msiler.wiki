@@ -1,3 +1,8 @@
+## Msiler 2.2 (unreleased)
+### New features
+* **Visual studio 2017 support (incl. Community version)**
+### Changes
+* Removed support for old VS versions. Last version with VS2012/2013/2015 support can be [downloaded here](https://ci.appveyor.com/project/segrived/msiler/build/1.0.213/artifacts)
 ## Msiler 2.1.1
 ### Bug fixes
 * Bug fixed: follow mode did not work with nested types
