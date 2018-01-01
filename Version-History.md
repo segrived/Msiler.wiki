@@ -1,12 +1,41 @@
-## Msiler 2.2 (unreleased)
+## Msiler 2.2
 ### New features
 * **Visual studio 2017 support (incl. Community version)**
+* **Highlight active line**: when enabled, active line in bytecode listing will be highlighed
+* **Show instruction description in listing**: when enabled, instruction information will be shown before or after (based on setting) every instruction
+
+**Example**: when Instruction description mode = *disabled*
+```
+IL_0013 | 16         | ldc.i4.0
+IL_0014 | 0C         | stloc.2
+IL_0015 | 2B48       | br.s        IL_0089
+```
+
+when Instruction description mode = *BeforeLine*
+```
+// ldc.i4.0: Push 0 onto the stack as int32.
+IL_0013 | 16         | ldc.i4.0
+// stloc.2: Pop a value from stack into local variable 2.
+IL_0014 | 0C         | stloc.2
+// br.s: Branch to target, short form.
+IL_0015 | 2B48       | br.s        IL_0089
+```
+when Instruction description mode = *AfterInstruction*
+```
+IL_0013 | 16         | ldc.i4.0 // ldc.i4.0: Push 0 onto the stack as int32.
+IL_0014 | 0C         | stloc.2 // stloc.2: Pop a value from stack into local variable 2.
+IL_0015 | 2B48       | br.s        IL_0089 // br.s: Branch to target, short form.
+```
+* **Clickable offsets in listing**: you can get to offset of function under cursor by double click of middle mouse button
+
 ### Changes
 * Removed support for old VS versions. Last version with VS2012/2013/2015 support can be [downloaded here](https://ci.appveyor.com/project/segrived/msiler/build/1.0.213/artifacts)
+
 ## Msiler 2.1.1
 ### Bug fixes
 * Bug fixed: follow mode did not work with nested types
 * Bug fixed: follow mode did not work with methods which has multidimensional array parameters
+
 
 ## Msiler 2.1
 ### New features
@@ -28,6 +57,7 @@
 * "Simplify function names" feature was extended
 * Added "What's new" link to welcome screen
 
+
 ## Msiler 2.0
 ### New features
 * Copy listing feature (```CTRL+C``` or from context menu)
@@ -43,7 +73,7 @@
 
 #### New options
 
-##### Gloabal options
+##### Global options
 * **Update listing only if toolbox is visible** - if enabled, bytecode listing will be updated, only if Msiler windows is visible. It can be useful, because hidden Msiler window will not perform any actions. This feature should be disabled, if you has Msiler as background tab (for example), because in this case bytecode content will not be updated. *(default: true)*
 
 ##### User interface
@@ -100,6 +130,7 @@ IL_0021 ldc.i4.0
 * Added "About" windows
 * Updated VSIX preview
 
+
 ## Msiler 1.1
 * Visual Studio 2015 support (was tested in RC version)
 * Hide nop instructions feature
@@ -108,6 +139,7 @@ IL_0021 ldc.i4.0
 * Do not reanalyse data if output assembly was not changed
 * Simple function names instead of full signatures
 * Other fixes and optimizations
+
 
 ## Msiler 1.0
 First version
