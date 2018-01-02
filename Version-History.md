@@ -1,3 +1,8 @@
+## Msiler 2.2.1
+### Bug fixes
+* Fixed output executable path resolving when OutputPath based on SolutionDir property
+* Fixed output executable path resolving when active project located in solution subdirectory
+
 ## Msiler 2.2
 ### New features
 * **Visual studio 2017 support (incl. Community version)**
